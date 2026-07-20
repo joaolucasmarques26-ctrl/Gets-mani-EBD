@@ -1,0 +1,193 @@
+{
+  "challenges": [
+    {
+      "code": "EZ3Q",
+      "name": "Lição 1 - Ezequiel e o Templo",
+      "teacherName": "Prof. Silas",
+      "lessonText": "Vale de Ossos Secos e o Templo de Ezequiel. O livro de Ezequiel é cheio de visões extraordinárias, revelando a glória de Deus e Seu desejo de restaurar Seu povo israelita mesmo no exílio na Babilônia.",
+      "comments": "Esta lição ensina sobre esperança, o poder restaurador da Palavra de Deus e a promessa do novo templo.",
+      "status": "Ativo",
+      "questions": [
+        {
+          "id": "q_def_1",
+          "type": "multiple",
+          "title": "O que o profeta Ezequiel viu no vale que foi restaurado pelo sopro de vida de Deus?",
+          "options": [
+            "Um exército de ossos secos",
+            "Uma grande muralha de pedras",
+            "Um jardim florido",
+            "Carros de fogo"
+          ],
+          "correctAnswer": "Um exército de ossos secos",
+          "justification": "Ezequiel 37 relata a visão do vale de ossos secos que se juntaram e ganharam vida através do sopro do Espírito de Deus."
+        },
+        {
+          "id": "q_def_2",
+          "type": "boolean",
+          "title": "Ezequiel era tanto um profeta quanto um sacerdote da linhagem de Araão.",
+          "options": [
+            "Verdadeiro",
+            "Falso"
+          ],
+          "correctAnswer": "Verdadeiro",
+          "justification": "Ezequiel 1:3 indica que ele era filho de Buzi, um sacerdote, exercendo assim o ministério profético e sacerdotal."
+        },
+        {
+          "id": "q_def_3",
+          "type": "multiple",
+          "title": "Qual foi o símbolo que Deus mandou Ezequiel comer como sinal de que aceitava a palavra divina?",
+          "options": [
+            "Um rolo de pergaminho",
+            "Um pedaço de pão ázimo",
+            "Um fruto do deserto",
+            "Um mel silvestre"
+          ],
+          "correctAnswer": "Um rolo de pergaminho",
+          "justification": "Ezequiel 3:1-3 narra que Deus ordenou ao profeta comer o rolo, que em sua boca foi doce como o mel."
+        },
+        {
+          "id": "q_def_4",
+          "type": "boolean",
+          "title": "Deus chamou Ezequiel de 'Filho do homem' para destacar a sua fragilidade humana diante da soberania divina.",
+          "options": [
+            "Verdadeiro",
+            "Falso"
+          ],
+          "correctAnswer": "Verdadeiro",
+          "justification": "A expressão 'filho do homem' é usada mais de 90 vezes no livro para enfatizar a natureza humana do profeta face ao Deus Todo-Poderoso."
+        },
+        {
+          "id": "q_def_5",
+          "type": "boolean",
+          "title": "Na visão de Ezequiel, a glória do Senhor se retirou do templo antes de sua destruição devido às abominações do povo.",
+          "options": [
+            "Verdadeiro",
+            "Falso"
+          ],
+          "correctAnswer": "Verdadeiro",
+          "justification": "Em Ezequiel 10 e 11, vemos a triste retirada da glória de Deus do templo de Jerusalém por conta da idolatria cometida pelo povo."
+        },
+        {
+          "id": "q_def_6",
+          "type": "multiple",
+          "title": "Quem governava a Babilônia na época em que Ezequiel profetizou no exílio?",
+          "options": [
+            "Nabucodonosor",
+            "Ciro, o Grande",
+            "Dario, o Medo",
+            "Xerxes"
+          ],
+          "correctAnswer": "Nabucodonosor",
+          "justification": "Ezequiel foi levado cativo na segunda deportação ordenada pelo rei Nabucodonosor da Babilônia, junto com o rei Joaquim."
+        },
+        {
+          "id": "q_def_7",
+          "type": "boolean",
+          "title": "Ezequiel viu águas purificadoras que fluíam do templo e curavam as águas salgadas do Mar Morto.",
+          "options": [
+            "Verdadeiro",
+            "Falso"
+          ],
+          "correctAnswer": "Verdadeiro",
+          "justification": "Ezequiel 47 detalha a visão das águas que saem de debaixo do templo e trazem vida e saúde onde quer que fluam, inclusive no Mar Morto."
+        }
+      ],
+      "createdAt": "2026-07-19T19:50:06.997Z"
+    },
+    {
+      "code": "7FPU",
+      "name": "aula teste do programa no vs code  ",
+      "teacherName": "professor teste ",
+      "lessonText": "teste para ver se esta funciona \n1 teoricamente é para funciionar 100% \n2 a maioria dos erros foram corrigidos \nconclusão: vai funcionar ",
+      "comments": "acredito verdadeiramente que  vá funcionar ",
+      "status": "Ativo",
+      "questions": [
+        {
+          "id": "q_ai_1784493859631_0",
+          "type": "multiple",
+          "title": "Qual é a porcentagem teórica de funcionamento mencionada no primeiro ponto da lição?",
+          "options": [
+            "50%",
+            "75%",
+            "90%",
+            "100%"
+          ],
+          "correctAnswer": "100%",
+          "justification": "De acordo com o item 1 do texto base da lição, 'teoricamente é para funcionar 100%'. Isso nos lembra que, quando colocamos nossa fé e esforço na obra do Senhor, devemos sempre mirar na excelência e na totalidade de Seu plano perfeito."
+        },
+        {
+          "id": "q_ai_1784493859631_1",
+          "type": "boolean",
+          "title": "Verdadeiro ou Falso: Segundo o texto da lição, a maioria dos erros já foi devidamente corrigida.",
+          "options": [
+            "Verdadeiro",
+            "Falso"
+          ],
+          "correctAnswer": "Verdadeiro",
+          "justification": "O item 2 afirma claramente que 'a maioria dos erros foram corrigidos'. Espiritualmente, isso nos ensina o valor do arrependimento e da correção de rumo em nossas vidas, deixando para trás as falhas para caminhar na retidão."
+        },
+        {
+          "id": "q_ai_1784493859631_2",
+          "type": "multiple",
+          "title": "Qual é a conclusão definitiva apresentada no texto da nossa lição?",
+          "options": [
+            "será cancelado",
+            "precisa de revisão",
+            "vai funcionar",
+            "pode falhar"
+          ],
+          "correctAnswer": "vai funcionar",
+          "justification": "A conclusão expressa no texto é direta: 'vai funcionar'. Essa certeza pedagógica nos inspira a confiar nas promessas e na conclusão bem-sucedida de nossos projetos sob a direção de Deus."
+        },
+        {
+          "id": "q_ai_1784493859631_3",
+          "type": "boolean",
+          "title": "Verdadeiro ou Falso: Nas anotações adicionais, o professor demonstra dúvida se o programa realmente vai funcionar.",
+          "options": [
+            "Verdadeiro",
+            "Falso"
+          ],
+          "correctAnswer": "Falso",
+          "justification": "O professor afirma exatamente o oposto: 'acredito verdadeiramente que vá funcionar'. Isso demonstra um coração cheio de fé e convicção, que é a certeza das coisas que se esperam e a prova das coisas que não se veem (Hebreus 11:1)."
+        },
+        {
+          "id": "q_ai_1784493859632_4",
+          "type": "multiple",
+          "title": "Qual é o nome do professor responsável por ministrar esta aula teste?",
+          "options": [
+            "professor adjunto",
+            "professor teste",
+            "professor assistente",
+            "professor teológico"
+          ],
+          "correctAnswer": "professor teste",
+          "justification": "Conforme as informações da aula fornecidas no cabeçalho, o nome do docente é 'professor teste', que carinhosamente preparou este ambiente prático de aprendizado para nós."
+        },
+        {
+          "id": "q_ai_1784493859632_5",
+          "type": "multiple",
+          "title": "Verdadeiro ou Falso: O texto base explícito da nossa lição prática é 'teste para ver se esta funciona'.",
+          "options": [
+            "Verdadeiro",
+            "Falso",
+            "Nenhuma das alternativas",
+            "Ambas estão corretas"
+          ],
+          "correctAnswer": "Verdadeiro",
+          "justification": "Esta afirmação é verdadeira, pois o campo 'Texto Base da Lição' começa exatamente com a frase 'teste para ver se esta funciona', delimitando o propósito de experimentação e aprendizado ativo desta aula."
+        }
+      ],
+      "createdAt": "2026-07-19T20:45:17.909Z"
+    }
+  ],
+  "submissions": [
+    {
+      "id": "sub_1784513663407_iznh1",
+      "challengeCode": "7FPU",
+      "studentName": "teste1",
+      "score": 5,
+      "totalQuestions": 6,
+      "submittedAt": "2026-07-20T02:14:23.407Z"
+    }
+  ]
+}
